@@ -33,6 +33,8 @@ localStorage.setItem("tareas", JSON.stringify(tareas));           // guardar al 
 
 ## Pruébala
 
-Abre `index.html` en tu navegador. No necesita instalar nada.
+En línea: https://techoia.github.io/lista-tarea-tik-tok/
+
+O descarga el proyecto y abre `index.html` en tu navegador. No necesita instalar nada.
 
 Hecho para el canal TechoIA.
