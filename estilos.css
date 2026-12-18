@@ -1,0 +1,77 @@
+/* Estilos generales */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #F4EFE6;
+  color: #17171C;
+}
+
+.contenedor {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+/* Formulario: campo y botón en la misma fila */
+#formulario {
+  display: flex;
+  gap: 8px;
+}
+
+#campo {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #17171C;
+  border-radius: 10px;
+}
+
+button {
+  padding: 12px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2B59FF;
+  color: white;
+  cursor: pointer;
+}
+
+/* Lista de tareas */
+#lista {
+  list-style: none;
+  padding: 0;
+}
+
+.tarea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+}
+
+.tarea span {
+  flex: 1;
+  cursor: pointer;
+}
+
+/* Tarea hecha: texto tachado y gris */
+.tarea.hecha span {
+  text-decoration: line-through;
+  color: #8C877C;
+}
+
+.borrar {
+  background: #D43D1A;
+  padding: 8px 12px;
+}
